@@ -79,25 +79,46 @@ function App(){
   }
   setPage("quote");
   }
+  function goToCreditsPage(){
+    setPage("credits");
+  }
   if(page === "main"){
     return(
       <div>
       <div className="App">
         <h1>Random Quote Generator</h1>
         <p>Welcome to the Random Quote Generator! We hope you enjoy discovering new quotes!</p>
-        <button onClick={() => {generateQuote()}}>Generate Quote</button>
+        <button onClick={() => {generateQuote()}}>Generate Quote</button><br />
+        <button onClick={() => {goToCreditsPage()}}>Go to credits page!!!</button>
       </div><br />
       <div className="footer">
         <footer>© 2026 Random Quote Generator. ALL RIGHTS RESERVED.</footer>
       </div>
       </div>
     )
-  }else{
+  }else if(page==="quote"){
     return(
       <div className="App">
       <h1>Your Quote is....</h1>
       <p>{quote}</p><br />
       <button onClick={() => {setPage("main")}}>Back</button>
+      </div>
+    )
+  }else if(page==="credits"){
+    return(
+      <div className="credits">
+        <h1>Credits Page!</h1>
+        <p>Welcome to the Credits Page, here all of the people and programs that contriuted to this project will be listed!!
+        </p><br />
+        <h2>People/things That Contributed(Mostly nickanames for privacy purposes)</h2>
+        <ul>
+          <li>My dad</li>
+          <li>My mom</li>
+          <li>My wifi</li>
+          <li>My computer</li>
+          <li>Myself, Tom(The owner of Tom Labs)</li>
+        </ul><br />
+        <button onClick={() => {setPage("main")}}>Back</button>
       </div>
     )
   }

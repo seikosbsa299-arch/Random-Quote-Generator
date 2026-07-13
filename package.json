@@ -1,17 +1,17 @@
 {
-  "name": "cool-react-site",
+  "name": "Random-Quote-generator",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage":"https://seikosbsa299-arch.github.io/Random-Quote-Generator/",
-"scripts": {
-  "dev": "vite",
-  "build": "vite build",
-  "lint": "eslint .",
-  "preview": "vite preview",
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist"
-},
+  "homepage": "https://seikosbsa299-arch.github.io/Random-Quote-Generator/",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
   "dependencies": {
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
